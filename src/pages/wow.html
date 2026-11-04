@@ -1,0 +1,80 @@
+---
+_schema: default
+draft: false
+title: Veterans Membership
+page_description: Discounted Staunton Makerspace memberships for Veterans and their families, made possible by the JMU WOW program.
+noindex: true
+featured_image:
+  image_path:
+  image_alt:
+layout: layouts/page.html
+permalink: /wow/
+eleventyExcludeFromCollections: true
+hero:
+  _bookshop_name: sections/hero--simple
+  content:
+    heading:
+      _bookshop_name: generic/heading
+      eyebrow_headline: Thank You For Your Service
+      primary_heading: Veterans Membership
+      eyebrow_headline_hierarchy: h3
+      primary_heading_hierarchy: h1
+    description: >-
+      Through a generous $3,000 grant from the
+      [WOW program at James Madison University](https://www.jmu.edu/chbs/kinesiology/empowerment3/index.shtml),
+      the Staunton Makerspace is able to offer discounted memberships to Veterans and their families:
+      **$25/month** for an individual membership and **$40/month** for a family membership,
+      $50 off our standard rates.
+  styles:
+    content_alignment: center
+    color_group: primary
+content_blocks:
+  - _bookshop_name: sections/simple-text-block
+    content:
+      id:
+      heading:
+        _bookshop_name: generic/heading
+        eyebrow_headline: Before You Sign Up
+        primary_heading: Talk to Us First
+        eyebrow_headline_hierarchy: h3
+        primary_heading_hierarchy: h2
+      text:
+        _bookshop_name: generic/text-block
+        text: >-
+          Funding for this program is limited. **Please speak with someone at the makerspace to confirm
+          that funds are still available before signing up.** You can stop by our open house any Tuesday
+          at 7pm (please be here no later than 7:15), email
+          [support@stauntonmakerspace.com](mailto:support@stauntonmakerspace.com), or call (540) 324-9427.
+
+
+          Once the WOW funds are exhausted, the discounted rate will end. If you would like to continue
+          using the space after that, you will need to switch to a
+          [standard membership agreement](/get_started/) ($75/month individual, $90/month family).
+    styles:
+      color_group: secondary0
+---
+
+<section id="wow-membership" class="c-simple-text-block component component--primary">
+  <div class="c-simple-text-block__content">
+    <div class="c-heading">
+      <h3 class="c-heading__eyebrow_heading">After Confirming Availability</h3>
+      <h2 class="c-heading__primary_heading">Set up Membership Payments</h2>
+    </div>
+
+    <h3>Veteran Membership: $25/month</h3>
+    <form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_top">
+      <input type="hidden" name="cmd" value="_s-xclick" />
+      <input type="hidden" name="hosted_button_id" value="NLCLD6HQR482C" />
+      <input type="hidden" name="currency_code" value="USD" />
+      <input type="image" src="https://www.paypalobjects.com/en_US/i/btn/btn_subscribe_LG.gif" border="0" name="submit" title="PayPal - The safer, easier way to pay online!" alt="Subscribe" />
+    </form>
+
+    <h3>Veteran Family Membership: $40/month</h3>
+    <form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_top">
+      <input type="hidden" name="cmd" value="_s-xclick" />
+      <input type="hidden" name="hosted_button_id" value="9BYP3YJA2ZEHE" />
+      <input type="hidden" name="currency_code" value="USD" />
+      <input type="image" src="https://www.paypalobjects.com/en_US/i/btn/btn_subscribe_LG.gif" border="0" name="submit" title="PayPal - The safer, easier way to pay online!" alt="Subscribe" />
+    </form>
+  </div>
+</section>
