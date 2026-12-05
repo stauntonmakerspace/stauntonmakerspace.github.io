@@ -1,4 +1,4 @@
-{%  assign_local c = 'c-simple-text-block' %}
+{%  assign_local c = 'c-paypal-text-block' %}
 
 
 <section {% if content.id %}id="{{ content.id }}"{% endif %} class='{{c}} component component--{{ styles.color_group }}'>
@@ -6,63 +6,96 @@
     <div class='{{c}}__content'>
         {% bookshop "generic/heading" bind:content.heading %}
         {% if content.text %}{% bookshop "generic/text-block" bind:content.text %}{% endif %}
+<h2>Individual Memberships</h2>
+<h3>Monthly - $75</h3>
 
-<form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_top">
-  <input type="hidden" name="cmd" value="_s-xclick" />
-  <input type="hidden" name="hosted_button_id" value="SL44L7QPZZJDG" />
-  <table>
-    <tr>
-      <td>
-        <input type="hidden" name="on0" value="Monthy Membership"/>
-        Monthy Membership
-      </td>
-    </tr>
-    <tr>
-      <td>
-        <select name="os0">
-          <option value="Member">
-            Member $75.00 USD - month(s)
-          </option>
-          <option value="Family">
-            Family $90.00 USD - month(s)
-          </option>
-          <option value="Supporter">
-            Supporter $25.00 USD - month(s)
-          </option>
-        </select>
-      </td>
-    </tr>
-  </table>
-  <input type="hidden" name="currency_code" value="USD" />
-  <input type="image" src="https://www.paypalobjects.com/en_US/i/btn/btn_subscribe_LG.gif" border="0" name="submit" title="PayPal - The safer, easier way to pay online!" alt="Subscribe" />
-</form>
+<script src="https://www.paypal.com/sdk/js?client-id=AVQorW0f7w5wDQ0iZ-korie0sKyMN9Iw0NaR-hrDcT9iDXjRAoJC3OYOgJW4sqOMSspPgNrkGMMMzFU7&vault=true&intent=subscription" data-sdk-integration-source="button-factory"></script>
 
-<form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_top">
-  <input type="hidden" name="cmd" value="_s-xclick" />
-  <input type="hidden" name="hosted_button_id" value="BF59FSAKJQ6DC" />
-  <table>
-    <tr>
-      <td>
-        <input type="hidden" name="on0" value="Yearly Membership"/>
-        Yearly Membership
-      </td>
-    </tr>
-    <tr>
-      <td>
-        <select name="os0">
-          <option value="Member">
-            Member $810.00 USD - year(s)
-          </option>
-          <option value="Family">
-            Family $972.00 USD - year(s)
-          </option>
-        </select>
-      </td>
-    </tr>
-  </table>
-  <input type="hidden" name="currency_code" value="USD" />
-  <input type="image" src="https://www.paypalobjects.com/en_US/i/btn/btn_subscribeCC_LG.gif" border="0" name="submit" title="PayPal - The safer, easier way to pay online!" alt="Subscribe" />
-</form>
+<div id="paypal-button-container-P-7628159835877993SMX7SAOY"></div>
+<script>
+  paypal.Buttons({
+      style: {
+          shape: 'pill',
+          color: 'white',
+          layout: 'horizontal',
+          label: 'subscribe'
+      },
+      createSubscription: function(data, actions) {
+        return actions.subscription.create({
+          /* Creates the subscription */
+          plan_id: 'P-7628159835877993SMX7SAOY'
+        });
+      },
+      onApprove: function(data, actions) {
+        alert(data.subscriptionID); // You can add optional success message for the subscriber here
+      }
+  }).render('#paypal-button-container-P-7628159835877993SMX7SAOY'); // Renders the PayPal button
+</script>
 
+<h3>Annual - $810</h3>
+<div id="paypal-button-container-P-55U1092538383973XNMHYI3Q"></div>
+<script>
+  paypal.Buttons({
+      style: {
+          shape: 'pill',
+          color: 'white',
+          layout: 'horizontal',
+          label: 'subscribe'
+      },
+      createSubscription: function(data, actions) {
+        return actions.subscription.create({
+          /* Creates the subscription */
+          plan_id: 'P-55U1092538383973XNMHYI3Q'
+        });
+      },
+      onApprove: function(data, actions) {
+        alert(data.subscriptionID); // You can add optional success message for the subscriber here
+      }
+  }).render('#paypal-button-container-P-55U1092538383973XNMHYI3Q'); // Renders the PayPal button
+</script>
+<div class='{{c}}__spacer'></div>
+<h2>Family Memberships</h2>
+<h3>Monthly - $90</h3>
+<div id="paypal-button-container-P-8F196630AL7613623NMHX5KY"></div>
+<script>
+  paypal.Buttons({
+      style: {
+          shape: 'pill',
+          color: 'white',
+          layout: 'horizontal',
+          label: 'subscribe'
+      },
+      createSubscription: function(data, actions) {
+        return actions.subscription.create({
+          /* Creates the subscription */
+          plan_id: 'P-8F196630AL7613623NMHX5KY'
+        });
+      },
+      onApprove: function(data, actions) {
+        alert(data.subscriptionID); // You can add optional success message for the subscriber here
+      }
+  }).render('#paypal-button-container-P-8F196630AL7613623NMHX5KY'); // Renders the PayPal button
+</script>
+<h3>Annual - $972</h3>
+<div id="paypal-button-container-P-6CA11338BX851072ENMHYJJY"></div>
+<script>
+  paypal.Buttons({
+      style: {
+          shape: 'pill',
+          color: 'white',
+          layout: 'horizontal',
+          label: 'subscribe'
+      },
+      createSubscription: function(data, actions) {
+        return actions.subscription.create({
+          /* Creates the subscription */
+          plan_id: 'P-6CA11338BX851072ENMHYJJY'
+        });
+      },
+      onApprove: function(data, actions) {
+        alert(data.subscriptionID); // You can add optional success message for the subscriber here
+      }
+  }).render('#paypal-button-container-P-6CA11338BX851072ENMHYJJY'); // Renders the PayPal button
+</script>
 </div>
 </section>

@@ -1,4 +1,4 @@
-.c-simple-text-block {
+.c-paypal-text-block {
     display: grid;
     grid-template-columns: var(--twelve-column-grid);
     justify-content: center;
@@ -10,8 +10,14 @@
         flex-direction: column;
         justify-content: center;
         align-items: flex-start;
-        gap: var(--gap-extra-large);
-        align-self: stretch;               
+        gap: var(--gap-normal);
+        align-self: stretch;
+                      
+    }
+    &__spacer {
+        border: 1px white solid;
+        display: flex;
+        align-self: stretch;
     }
 
     /* Desktop view */

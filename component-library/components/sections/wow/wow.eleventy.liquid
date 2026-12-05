@@ -1,0 +1,55 @@
+{%  assign_local c = 'c-wow-text-block' %}
+
+
+<section {% if content.id %}id="{{ content.id }}"{% endif %} class='{{c}} component component--{{ styles.color_group }}'>
+
+    <div class='{{c}}__content'>
+        {% bookshop "generic/heading" bind:content.heading %}
+        {% if content.text %}{% bookshop "generic/text-block" bind:content.text %}{% endif %}
+<h3>Veteran Membership: $25/month</h3>
+<script src="https://www.paypal.com/sdk/js?client-id=AVQorW0f7w5wDQ0iZ-korie0sKyMN9Iw0NaR-hrDcT9iDXjRAoJC3OYOgJW4sqOMSspPgNrkGMMMzFU7&vault=true&intent=subscription" data-sdk-integration-source="button-factory"></script>
+
+    <div id="paypal-button-container-P-3VF26046YE099361VNMKDHUA"></div>
+<script>
+  paypal.Buttons({
+      style: {
+          shape: 'pill',
+          color: 'white',
+          layout: 'horizontal',
+          label: 'subscribe'
+      },
+      createSubscription: function(data, actions) {
+        return actions.subscription.create({
+          /* Creates the subscription */
+          plan_id: 'P-3VF26046YE099361VNMKDHUA'
+        });
+      },
+      onApprove: function(data, actions) {
+        alert(data.subscriptionID); // You can add optional success message for the subscriber here
+      }
+  }).render('#paypal-button-container-P-3VF26046YE099361VNMKDHUA'); // Renders the PayPal button
+</script>
+
+    <h3>Veteran Family Membership: $40/month</h3>
+    <div id="paypal-button-container-P-7SY88307A4386134VNMKDH7A"></div>
+<script>
+  paypal.Buttons({
+      style: {
+          shape: 'pill',
+          color: 'white',
+          layout: 'horizontal',
+          label: 'subscribe'
+      },
+      createSubscription: function(data, actions) {
+        return actions.subscription.create({
+          /* Creates the subscription */
+          plan_id: 'P-7SY88307A4386134VNMKDH7A'
+        });
+      },
+      onApprove: function(data, actions) {
+        alert(data.subscriptionID); // You can add optional success message for the subscriber here
+      }
+  }).render('#paypal-button-container-P-7SY88307A4386134VNMKDH7A'); // Renders the PayPal button
+</script>
+</div>
+</section>

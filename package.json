@@ -30,15 +30,15 @@
   "devDependencies": {
     "@11ty/eleventy": "^2.0.1",
     "@11ty/eleventy-img": "^6.0.4",
-    "@bookshop/sass": "^3.18.2",
+    "@bookshop/sass": "3.20.0",
     "eleventy-plugin-svg-contents": "^0.7.0",
     "outdent": "^0.8.0"
   },
   "dependencies": {
-    "@bookshop/browser": "3.18.2",
-    "@bookshop/eleventy-bookshop": "3.18.2",
-    "@bookshop/eleventy-engine": "^3.18.2",
-    "@bookshop/generate": "3.18.2",
+    "@bookshop/browser": "3.20.0",
+    "@bookshop/eleventy-bookshop": "3.20.0",
+    "@bookshop/eleventy-engine": "3.20.0",
+    "@bookshop/generate": "3.20.0",
     "body-scroll-lock": "^4.0.0-beta.0",
     "dotenv": "^17.4.0",
     "esbuild": "^0.28.0",
