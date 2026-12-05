@@ -26,7 +26,7 @@ Dan, Paulson, or Aaron) to get access to the server.
 From there, you can just copy the generated files (in _site) to the right location on the server 
 (/var/www/www.stauntonmakerspace.org).  I use rsync to do this, and run the following command:
 ``` bash
-rsync -r _site/ makerspace:/var/www/www.stauntonmakerspace.org
+rsync -avh --update _site/ makerspace:/var/www/www.stauntonmakerspace.org
 ```
 
 ## Venture
